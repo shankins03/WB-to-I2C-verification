@@ -1,0 +1,37 @@
+# ModelSim/QuestaSim generated files
+work/
+*.wlf
+transcript
+*.log
+*.ucdb
+*.vstf
+*.qdb
+*.qpg
+*.qtl
+*.bin
+*.db
+qrun.out
+vsim.wlf
+
+# Coverage files
+covhtmlreport/
+*.ucdb
+sim_and_testplan_merged.ucdb
+
+# Backup files
+*.bak
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Visualizer files
+.visualizer/
+
+# Temporary files
+*.tmp
+*.swp
+*~
+
